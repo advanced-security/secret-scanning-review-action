@@ -19,5 +19,5 @@ permissions:
 
 jobs:
   dependency-review:
-    uses: advanced-security/reusable-workflows/.github/workflows/dependency-review.yml@3dce64cbf4e4b35282a17b8c8bc238ede50a89e7 # main
+    uses: advanced-security/reusable-workflows/.github/workflows/dependency-review.yml@5d9b67c7060163b2e0230582f3a95729b5d79456 # main
     secrets: inherit
